@@ -24,7 +24,7 @@ const PAGES = {
   reports:       <Reports />,
   meetings:      <Meetings />,
   announcements: <Announcements />,
-  analytics:     <Analytics />,
+analytics: <div>Analytics is under maintenance</div>,
   profile:       <Profile />,
   settings:      <Settings />,
 };
